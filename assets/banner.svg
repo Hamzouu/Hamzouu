@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="100%" role="img" aria-label="Hamza Elaamely — Étudiant &amp; Junior AI Consultant · Builder — Veille, Test, Build">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E0E0E"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+    <style>
+      .name   { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 800; fill: #F5F5F5; }
+      .role   { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 400; fill: #A1A1AA; }
+      .tag    { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 600; fill: #F5F5F5; letter-spacing: 2px; }
+      .loc    { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 500; fill: #A1A1AA; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <!-- Left accent rule -->
+  <rect x="96" y="92" width="4" height="136" rx="2" fill="#F97316"/>
+
+  <!-- Location, top-right -->
+  <text x="1184" y="64" text-anchor="end" font-size="22" class="loc">Suisse</text>
+  <text x="1208" y="66" text-anchor="end" font-size="26">🇨🇭</text>
+
+  <!-- Name -->
+  <text x="128" y="150" font-size="68" class="name" letter-spacing="6">HAMZA ELAAMELY</text>
+
+  <!-- Role -->
+  <text x="130" y="196" font-size="27" class="role">Étudiant &amp; Junior AI Consultant · Builder</text>
+
+  <!-- Tagline with accent underline -->
+  <text x="130" y="256" font-size="24" class="tag">VEILLE → TEST → BUILD</text>
+  <rect x="130" y="272" width="332" height="3" rx="1.5" fill="#F97316"/>
+</svg>
