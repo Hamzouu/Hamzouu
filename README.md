@@ -128,13 +128,16 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.
 </div>
 
 <div align="center">
+  <a href="https://www.hamza-elaamely.ch"><img src="./assets/btn-portfolio.svg" width="46%" alt="Mon portfolio — hamza-elaamely.ch" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:contact@hamza-elaamely.ch"><img src="./assets/btn-email.svg" width="46%" alt="M'écrire — contact@hamza-elaamely.ch" /></a>
+</div>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://www.hamza-elaamely.ch)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/hamza-el-aamely/)
-&nbsp;
-[![X](https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HamzaElAamely)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:contact@hamza-elaamely.ch)
+<br/>
 
+<div align="center">
+  <h3>On se suit ?</h3>
+  <a href="https://www.linkedin.com/in/hamza-el-aamely/"><img src="./assets/social-linkedin.svg" width="31%" alt="LinkedIn — Hamza El Aamely" /></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/HamzaElAamely"><img src="./assets/social-x.svg" width="31%" alt="X — @HamzaElAamely" /></a>
 </div>
