@@ -10,9 +10,11 @@
 
 <div align="center">
 
-| Étudiant | Junior AI Consultant | Builder |
-| :-: | :-: | :-: |
-| Informatique de Gestion · ETML-ES | CIMO · via BS-Team | Inkly · co-fondateur |
+![Étudiant](https://img.shields.io/badge/%C3%89tudiant-18181B?style=for-the-badge)
+&nbsp;
+![Junior AI Consultant](https://img.shields.io/badge/Junior_AI_Consultant-F97316?style=for-the-badge)
+&nbsp;
+![Builder](https://img.shields.io/badge/Builder-18181B?style=for-the-badge)
 
 </div>
 
@@ -78,14 +80,14 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.
 
 `Boîte à outils`
 
-![Cursor](https://img.shields.io/badge/Cursor-18181B?style=for-the-badge)
+![Cursor](https://img.shields.io/badge/Cursor-18181B?style=for-the-badge&logo=cursor&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-18181B?style=for-the-badge&logo=openai&logoColor=white)
 ![Copilot](https://img.shields.io/badge/Copilot-18181B?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-18181B?style=for-the-badge&logo=figma&logoColor=F24E1E)
 ![Stitch](https://img.shields.io/badge/Stitch-18181B?style=for-the-badge)
 ![Gamma](https://img.shields.io/badge/Gamma-18181B?style=for-the-badge)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-18181B?style=for-the-badge&logo=openai&logoColor=white)
-![NotebookLM](https://img.shields.io/badge/NotebookLM-18181B?style=for-the-badge&logo=googlegemini&logoColor=white)
+![NotebookLM](https://img.shields.io/badge/NotebookLM-18181B?style=for-the-badge&logo=notebooklm&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-18181B?style=for-the-badge&logo=ollama&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-18181B?style=for-the-badge&logo=obsidian&logoColor=7C3AED)
 
@@ -95,14 +97,14 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.
   <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2&width=100%" alt="" />
 </div>
 
-<h3>Activité</h3>
+<h3>Focus</h3>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hamzouu&custom_title=Contributions&bg_color=00000000&color=F97316&line=F97316&point=F5F5F5&area=true&area_color=F97316&hide_border=true&radius=8" alt="Graphe d'activité" />
-</p>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzouu&layout=compact&hide_border=true&langs_count=8&title_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Langages" />
+  <img src="https://img.shields.io/badge/Agentic_AI-F97316?style=for-the-badge" alt="Agentic AI" />
+  <img src="https://img.shields.io/badge/RAG-F97316?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Voice-F97316?style=for-the-badge" alt="Voice" />
+  <img src="https://img.shields.io/badge/Mobile-F97316?style=for-the-badge" alt="Mobile" />
+  <img src="https://img.shields.io/badge/Automatisation-F97316?style=for-the-badge" alt="Automatisation" />
 </p>
 
 <details>
