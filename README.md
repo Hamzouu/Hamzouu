@@ -4,11 +4,9 @@
 
 <div align="center">
 
-**Je teste les outils IA dès leur sortie et je construis ce qu'ils rendent possible.**
+[![Typing](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=900&color=F97316&center=true&vCenter=true&width=620&height=42&lines=Je+teste%2C+je+construis.;Mobile+%C2%B7+Voice+%C2%B7+Agents+%C2%B7+RAG;Inkly+%C2%B7+Orato+%C2%B7+Obsidian)](https://github.com/Hamzouu)
 
 </div>
-
-<br/>
 
 <div align="center">
 
@@ -18,25 +16,56 @@
 
 </div>
 
-<br/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2&width=100%" alt="" />
+</div>
 
-### Projets
+<h3>Projets</h3>
 
-**Inkly** · co-fondateur<br/>
-La prise de rendez-vous, sans se perdre dans les messages privés.<br/>
-`Mobile` `Scoring` `Chat` `Claude Code`
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Orato**<br/>
-Le devis et le suivi de chantier, à la voix.<br/>
-`n8n` `RAG` `Voice`
+**Inkly** · _co-fondateur_
 
-**Obsidian + Claude Code**<br/>
-Un wiki de vie qui s'auto-organise, façon Karpathy.<br/>
-`Obsidian` `Claude Code` `Markdown`
+La prise de rendez-vous, sans se perdre dans les messages privés.
 
-<br/>
+![Mobile](https://img.shields.io/badge/Mobile-1F1F1F?style=flat-square)
+![Scoring](https://img.shields.io/badge/Scoring-1F1F1F?style=flat-square)
+![Chat](https://img.shields.io/badge/Chat-1F1F1F?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
-### Stack
+</td>
+<td width="33%" valign="top">
+
+**Orato**
+
+Le devis et le suivi de chantier, à la voix.
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-1F1F1F?style=flat-square)
+![Voice](https://img.shields.io/badge/Voice-1F1F1F?style=flat-square)
+
+</td>
+<td width="33%" valign="top">
+
+**Obsidian + Claude Code**
+
+Un wiki de vie qui s'auto-organise, façon Karpathy.
+
+![Obsidian](https://img.shields.io/badge/Obsidian-1F1F1F?style=flat-square&logo=obsidian&logoColor=7C3AED)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-1F1F1F?style=flat-square&logo=markdown&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2&width=100%" alt="" />
+</div>
+
+<h3>Stack</h3>
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
@@ -53,10 +82,23 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.<br/>
 ![Ollama](https://img.shields.io/badge/Ollama-1F1F1F?style=flat-square&logo=ollama&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-1F1F1F?style=flat-square&logo=obsidian&logoColor=7C3AED)
 
-<br/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2&width=100%" alt="" />
+</div>
+
+<h3>Activité</h3>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hamzouu&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=F97316&icon_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzouu&layout=compact&hide_border=true&langs_count=8&title_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Langages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hamzouu&hide_border=true&background=00000000&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=F97316&sideLabels=9CA3AF&sideNums=9CA3AF&stroke=9CA3AF&dates=6B7280&dayLabels=9CA3AF" alt="Streak" />
+</p>
 
 <details>
-<summary><b>Mon parcours dans l'IA (2024 → 2026)</b></summary>
+<summary><b>Mon parcours dans l'IA · 2024 → 2026</b></summary>
 
 <br/>
 
@@ -71,7 +113,9 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.<br/>
 
 </details>
 
-<br/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2&width=100%" alt="" />
+</div>
 
 <div align="center">
 
