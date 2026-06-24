@@ -67,20 +67,29 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.
 
 <h3>Stack</h3>
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Hermes](https://img.shields.io/badge/Hermes-1F1F1F?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-1F1F1F?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-1F1F1F?style=flat-square&logo=openai&logoColor=white)
-![Copilot](https://img.shields.io/badge/Copilot-1F1F1F?style=flat-square&logo=githubcopilot&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1F1F1F?style=flat-square&logo=figma&logoColor=F24E1E)
-![Stitch](https://img.shields.io/badge/Stitch-1F1F1F?style=flat-square)
-![Gamma](https://img.shields.io/badge/Gamma-1F1F1F?style=flat-square)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-1F1F1F?style=flat-square&logo=openai&logoColor=white)
-![NotebookLM](https://img.shields.io/badge/NotebookLM-1F1F1F?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-1F1F1F?style=flat-square&logo=ollama&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-1F1F1F?style=flat-square&logo=obsidian&logoColor=7C3AED)
+<div align="center">
+
+`Au quotidien`
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Hermes](https://img.shields.io/badge/Hermes-18181B?style=for-the-badge)
+
+`Boîte à outils`
+
+![Cursor](https://img.shields.io/badge/Cursor-18181B?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-18181B?style=for-the-badge&logo=openai&logoColor=white)
+![Copilot](https://img.shields.io/badge/Copilot-18181B?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-18181B?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Stitch](https://img.shields.io/badge/Stitch-18181B?style=for-the-badge)
+![Gamma](https://img.shields.io/badge/Gamma-18181B?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-18181B?style=for-the-badge&logo=openai&logoColor=white)
+![NotebookLM](https://img.shields.io/badge/NotebookLM-18181B?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-18181B?style=for-the-badge&logo=ollama&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-18181B?style=for-the-badge&logo=obsidian&logoColor=7C3AED)
+
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2&width=100%" alt="" />
@@ -89,12 +98,11 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.
 <h3>Activité</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hamzouu&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=F97316&icon_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzouu&layout=compact&hide_border=true&langs_count=8&title_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Langages" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hamzouu&custom_title=Contributions&bg_color=00000000&color=F97316&line=F97316&point=F5F5F5&area=true&area_color=F97316&hide_border=true&radius=8" alt="Graphe d'activité" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Hamzouu&hide_border=true&background=00000000&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=F97316&sideLabels=9CA3AF&sideNums=9CA3AF&stroke=9CA3AF&dates=6B7280&dayLabels=9CA3AF" alt="Streak" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzouu&layout=compact&hide_border=true&langs_count=8&title_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Langages" />
 </p>
 
 <details>
