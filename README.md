@@ -129,9 +129,12 @@ Un wiki de vie qui s'auto-organise, façon Karpathy.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hamza--elaamely.ch-F97316?style=flat-square&logo=vercel&logoColor=white)](https://www.hamza-elaamely.ch)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-el-aamely/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/HamzaElAamely)
-[![Email](https://img.shields.io/badge/Email-contact@hamza--elaamely.ch-A1A1AA?style=flat-square&logo=maildotru&logoColor=white)](mailto:contact@hamza-elaamely.ch)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://www.hamza-elaamely.ch)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/hamza-el-aamely/)
+&nbsp;
+[![X](https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HamzaElAamely)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:contact@hamza-elaamely.ch)
 
 </div>
