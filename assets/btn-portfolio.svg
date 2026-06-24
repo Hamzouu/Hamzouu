@@ -7,10 +7,12 @@
     <style>.t{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;}</style>
   </defs>
   <rect x="2" y="2" width="476" height="108" rx="20" fill="url(#g)"/>
-  <g transform="translate(46,40) scale(1.45)" fill="#0E0E0E">
-    <path d="m12 1.608 12 20.784H0Z"/>
+  <g transform="translate(34,26) scale(0.1172)">
+    <rect width="512" height="512" rx="112" fill="#1E1B17"/>
+    <circle cx="396" cy="116" r="44" fill="#E0982A"/>
+    <path fill="#F7F3EC" d="M137 137h66v94h106v-94h66v238h-66V282H203v93h-66V137Z"/>
   </g>
-  <text x="108" y="54" class="t" font-size="31" font-weight="800" letter-spacing="1.5" fill="#0E0E0E">PORTFOLIO</text>
-  <text x="109" y="82" class="t" font-size="18" font-weight="500" fill="#0E0E0E" opacity="0.72">hamza-elaamely.ch</text>
-  <text x="442" y="70" class="t" font-size="36" font-weight="700" fill="#0E0E0E" text-anchor="end">&#8594;</text>
+  <text x="116" y="54" class="t" font-size="31" font-weight="800" letter-spacing="1.5" fill="#0E0E0E">PORTFOLIO</text>
+  <text x="117" y="82" class="t" font-size="18" font-weight="500" fill="#0E0E0E" opacity="0.72">hamza-elaamely.ch</text>
+  <text x="446" y="70" class="t" font-size="36" font-weight="700" fill="#0E0E0E" text-anchor="end">&#8594;</text>
 </svg>
